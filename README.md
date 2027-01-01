@@ -29,6 +29,6 @@ The SHA-256 sum of every file is at the bottom of the [download page](https://ve
 
 Open an [issue in velivpn/veli](https://github.com/velivpn/veli/issues): it is one place for all the apps. Please don't post your links and keys.
 
-The source code is not published here.
+The code is private for now. This repository is here for the download links and docs.
 
 [Terms](https://velivpn.com/terms/) · [Privacy](https://velivpn.com/privacy/)
