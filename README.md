@@ -2,9 +2,17 @@
 
 # Veli for Android and Android TV
 
+**English** · [Русский](README.ru.md) · [简体中文](README.zh.md) · [العربية](README.ar.md) · [فارسی](README.fa.md)
+
 A free VPN app for phones, tablets and TVs with Android 8.0 or newer. Paste a link from your VPN service, scan a QR code, or connect to your own server. No sign-up, no email.
 
 **[Download](https://velivpn.com/dl/android/)** · [Website](https://velivpn.com/download/android/) · [Docs](https://velivpn.com/docs/android/)
+
+<p>
+<img src="images/en/home.webp" width="32%" alt="Home, the VPN is on">
+<img src="images/en/profiles.webp" width="32%" alt="Profiles">
+<img src="images/en/apps-and-sites.webp" width="32%" alt="Apps and sites">
+</p>
 
 - [Which file to take](#which-file-to-take)
 - [Install on a phone](#install-on-a-phone)
@@ -20,7 +28,7 @@ A free VPN app for phones, tablets and TVs with Android 8.0 or newer. Paste a li
 |---|---|---|
 | one file for all | any phone, tablet or TV. Take this one if you are not sure | [Download](https://velivpn.com/dl/android/) |
 | arm64-v8a | almost every phone, a smaller file | [Download](https://velivpn.com/dl/android-arm64/) |
-| armv7 | most TVs, set-top boxes and older phones, a smaller file | [Download](https://velivpn.com/dl/android-armv7/) |
+| armeabi-v7a | most TVs, set-top boxes and older phones, a smaller file | [Download](https://velivpn.com/dl/android-armv7/) |
 | x86_64 | emulators and x86 devices | [Download](https://velivpn.com/dl/android-x86_64/) |
 
 If you took the big one, don't worry: from then on the app updates itself with the file for your processor.
@@ -35,6 +43,10 @@ If you took the big one, don't worry: from then on the app updates itself with t
 Is the server already in Veli on your computer? Open the profile's menu there, choose "QR code for the phone" and scan it: Add → "Scan a QR code".
 
 ## Install on a TV
+
+<p>
+<img src="images/en/tv.webp" width="70%" alt="Veli on a TV">
+</p>
 
 1. Put the Downloader app on the TV and type `velivpn.com/dl/tv` in it. Or bring the APK on a USB stick. Allow the install when the TV asks.
 2. Open Veli and choose "From a phone". A QR code appears on the screen.
